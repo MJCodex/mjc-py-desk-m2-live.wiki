@@ -1,4 +1,4 @@
-# Uso M2 Monitor
+# M2 Monitor
 
 ## Instalación
 
